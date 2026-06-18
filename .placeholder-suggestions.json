@@ -1,0 +1,19 @@
+{
+  "BetrugsmascheMeldenDialog.tsx": {
+    "datum_uhrzeit": "z. B. heute, 14:30 Uhr",
+    "betrugsmaschen": "Wähle eine oder mehrere Kategorien",
+    "sonstige_masche": "Falls deine Situation nicht passt, beschreibe die Betrugsmasche hier...",
+    "beschreibung": "Was ist passiert? Wie hat der Betrüger vorgegangen? Was wurde gefordert oder gestohlen?",
+    "fahrzeugkennzeichen": "z. B. AB-CD 123",
+    "taeter_beschreibung": "Aussehen, Alter, besondere Merkmale, Kleidung...",
+    "melder_vorname": "z. B. Max",
+    "melder_nachname": "z. B. Mustermann",
+    "melder_strasse": "z. B. Hauptstraße",
+    "melder_hausnummer": "z. B. 42",
+    "melder_postleitzahl": "z. B. 10115",
+    "melder_ort": "z. B. Berlin",
+    "melder_telefon": "z. B. 030 12345678",
+    "melder_email": "z. B. max@example.com",
+    "anonym": "Anonym melden"
+  }
+}

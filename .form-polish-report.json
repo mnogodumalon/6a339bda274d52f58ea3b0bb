@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Betrugsmasche melden": {
+      "placeholders_set": 14,
+      "defaults_keys": ["datum_uhrzeit"],
+      "computed_keys": [],
+      "reason": "Reine Datenerfassung/Stammdaten ohne Berechnungen. Keine Preise, Mengen, Dauer-Paare oder applookup-Zielfelder mit numerischen Werten. Nur Vorfallmeldung mit Datum, Kategorien, Beschreibungen und Kontaktdaten."
+    }
+  }
+}
